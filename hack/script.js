@@ -4,7 +4,7 @@ const NossaSafraApp = {
             {
                 id: 1,
                 tipo: "Açaí",
-                imagem: "images/acai.jpeg",
+                imagem: "./images/acai.jpeg",
                 quantidade: 200,
                 colheita: "2025-10-10",
                 entrega: "2025-10-12",
